@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+Disallow: /saved/
+
+Sitemap: https://sarowar277.github.io/sillage/sitemap.xml
